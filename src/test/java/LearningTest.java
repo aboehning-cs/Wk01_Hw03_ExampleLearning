@@ -8,7 +8,7 @@ import java.util.List;
 import static org.junit.jupiter.api.Assertions.*;
 
 /**
- * [Brief one-sentence description of what this class does.]
+ * This class contains unit tests for methods in Learning class.
  *
  * @author Analiza Boehning
  * @version 0.1.0
@@ -24,6 +24,7 @@ class LearningTest {
     void tearDown() {
     }
 
+    // Compares two learning objects are equal
     @Test
     void equalityTest() {
         List<String> books = new ArrayList<>();
@@ -31,9 +32,11 @@ class LearningTest {
         Learning learningOne = new Learning();
         Learning learningTwo = new Learning();
 
+        // considered equal?
         assertEquals(learningOne, learningTwo);
     }
 
+    // Returns the list of books that were stored
     @Test
     void getBooks() {
         List<String> books = new ArrayList<>();
@@ -45,6 +48,7 @@ class LearningTest {
         assertEquals(as, learningOne.getBooks().getFirst());
     }
 
+    // Will store a new list of books in the books object
     @Test
     void setBooks() {
         List<String> books = new ArrayList<>();

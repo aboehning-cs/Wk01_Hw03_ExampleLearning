@@ -1,6 +1,6 @@
 /**
  * Exercise demonstrating encapsulation using private fields.
- * This class stores a name, a count, and doubled scores.
+ * This class stores a name, a count, and a score.
  *
  * @author Analiza Boehning
  * @version 0.1.0
@@ -33,24 +33,27 @@ public class EasyClass {
         return name;
     }
 
-    // Public setter that uses that private field we declared above and belongs to the object
-    // 'name' on the right-side is the parameter; or incoming value
+    // Sets the value for name field
     public void setName(String name) {
         this.name = name;
     }
 
+    // Returns count value
     public Integer getCount() {
         return count;
     }
 
+    // Sets count value
     public void setCount(Integer count) {
         this.count = count;
     }
 
+    // Returns score value
     public Double getScore() {
         return score;
     }
 
+    // Sets count value
     public void setScore(Double score) {
         this.score = score;
     }
